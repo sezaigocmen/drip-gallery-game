@@ -1,0 +1,8 @@
+{
+  "appId": "com.sezaigocmen.dripgallery",
+  "appName": "Drip Gallery",
+  "webDir": "www",
+  "backgroundColor": "#F6E2BE",
+  "ios": { "contentInset": "never", "scrollEnabled": false },
+  "plugins": { "NativePurchases": { "autoFinishTransactions": false } }
+}

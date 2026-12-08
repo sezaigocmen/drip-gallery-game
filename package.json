@@ -1,0 +1,28 @@
+{
+  "name": "drip-gallery-ios",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "kopru": "esbuild kopru/giris.js --bundle --format=iife --minify --target=safari16 --outfile=www/js/kopru.js",
+    "test": "node test/kural-test.mjs && node test/cozucu-test.mjs && node test/seviye-test.mjs && node test/akis-test.mjs",
+    "ios:ac": "cap open ios",
+    "ios:guncelle": "npm run kopru && cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.1.0",
+    "@capacitor/preferences": "^9.0.2",
+    "@capgo/native-purchases": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.0",
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "esbuild": "^0.28.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+test/cikti/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.cer
+*.mobileprovision
+*.p12
